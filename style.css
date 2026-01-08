@@ -1,0 +1,1074 @@
+*
+{
+    margin: 0;
+}
+.firstheader
+{
+    height: 30px;
+    display: flex;
+    justify-content: space-around;
+}
+.number
+{
+    font-weight: 100;
+}
+.par
+{
+    
+}
+.btn
+{
+    background-color: #479DCB;
+    color: white;
+}
+.member
+{
+    margin-left: 10px;
+    color: #A8B5BC;
+}
+.img
+{
+    display: none;
+}
+.secondheader
+{
+    height: 50px;
+    display: flex;
+    justify-content: space-around;
+}
+.minu
+{
+    width: 55%;
+    height: 30px;
+    margin-top: 10px;
+    justify-content: space-between;
+    display: flex;
+}
+.btn1
+{
+    width: 15%;
+}
+.par1
+{
+    position: relative;
+    right: 80px;
+    color: #93A2AB;
+}
+.herodiv
+{
+    width: 100%;
+    height: 500px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.herominu
+{
+    height: 100px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-top: 2px solid rgba(0, 0, 0, 0.14);
+    border-bottom: 2px solid rgba(0, 0, 0, 0.195);
+}
+.under
+{
+    width: 35%;
+    height: 300px;
+}
+.under1
+{
+width: 729px;
+height: 500px;
+background-image: url(./Картинка\ главного\ экрана.png);
+background-repeat: no-repeat;
+background-size: cover;
+}
+.width
+{
+    width: 100%;
+    height: 40px;
+    display: flex;
+    align-items: center;
+}
+.par1
+{
+    font-size: 20px;
+    margin-left: 100px;
+}
+.par2
+{
+    font-size: 25px;
+    width: 435px;
+    margin-top: 20px;
+}
+.btn2
+{
+    width: 162px;
+    height: 19px;
+    padding: 20px;
+    margin-top: 25px;
+    background-color: #479DCB;
+}
+.under2
+{
+    width: 15%;
+    height: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.h1h
+{
+    text-align: center;
+    margin-top: 80px;
+}
+.imgmap
+{
+    width: 100%;
+    height: 562px;
+    background-image: url(./Проект\ 105\ серый\ 2_34\ 1.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.herodoor
+{
+    width: 100%;
+    height: 545px;
+    background-color: #F2F3F3;
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.imagedoor
+{
+    width: 415px;
+    height: 540px;
+    background-image: url(./Дверь\ с\ мм.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.information
+{
+    width: 574px;
+    height: 385px;
+}
+.btn3
+{
+    width: 185px;
+    height: 19px;
+    padding: 25px;
+    margin-top: 35px;
+    background-color: #479DCB;
+    color: white;
+}
+.par4
+{
+    font-size: 20px;
+    width: 498px;
+}
+.par5
+{
+    font-size: 20px;
+}
+.par6
+{
+    font-size: 17px;
+    width: 524px;
+}
+.par3
+{
+    margin-left: 250px;
+    margin-top: 80px;
+}
+.herominu1
+{
+    width: 80%;
+    height: 600px;
+    margin: auto;
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.under3
+{
+    width: 32%;
+    height: 46%;
+    background-image: url(./Эконом.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.under4
+{
+    width: 32%;
+    height: 46%;
+    background-image: url(./Стандарт.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.under5
+{
+    width: 32%;
+    height: 46%;
+    background-image: url(./Премиум.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.under6
+{
+    width: 32%;
+    height: 46%;
+    background-image: url(./Терморазрыв\ \(1\).png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.under7
+{
+    width: 64%;
+    height: 46%;
+    background-image: url(./Распродажа.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.h3h
+{
+    margin-top: 30px;
+    margin-left: 140px;
+}
+.herominu2
+{
+    width: 80%;
+    height: 720px;
+    margin: auto;
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.image1
+{
+    width: 23%;
+    height: 46%;
+    background-image: url(./Массив.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.image2
+{
+    width: 23%;
+    height: 46%;
+    background-image: url(./Шпонированные.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.image3
+{
+    width: 23%;
+    height: 46%;
+    background-image: url(./Эко\ Шпон.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.image4
+{
+    width: 23%;
+    height: 46%;
+    background-image: url(./Винил.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.image5
+{
+    width: 23%;
+    height: 46%;
+    background-image: url(./Финиш\ Флекс.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.image6
+{
+    width: 23%;
+    height: 46%;
+    background-image: url(./Эмаль.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.image7
+{
+    width: 23%;
+    height: 46%;
+    background-image: url(./Стеклянные.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.image8
+{
+    width: 23%;
+    height: 46%;
+    background-image: url(./Эконом\ \(1\).png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.h4h
+{
+    margin-top: 30px;
+    margin-left: 140px;
+}
+.herominu3
+{
+    width: 80%;
+    height: 350px;
+    margin: auto;
+    margin-top: 40px;
+    display: flex;
+    justify-content: space-between;
+
+}
+.imgminu1
+{
+    width: 23%;
+    height: 100%;
+    background-image: url(./Раздвижные\ двери.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.imgminu
+{
+    width: 23%;
+    height: 100%;
+    background-image: url(./Складные\ двери.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.imgminu2
+{
+    width: 23%;
+    height: 100%;
+    background-image: url(./Арки\ и\ порталы.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.imgminu3
+{
+    width: 23%;
+    height: 100%;
+    background-image: url(./Распродажа.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.imgminu4
+{
+    width: 23%;
+    height: 100%;
+    background-image: url(./Арки\ и\ порталы.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: none;
+}
+.rabot
+{
+    width: 100%;
+    height: 571px;
+    margin-top: 100px;
+    background-color: #F2F3F3;
+}
+.h5h
+{
+    margin-left: 150px;
+    position: relative;
+    top: 100px;
+}
+.divminu
+{
+    width: 80%;
+    height: 270px;
+    margin-left: 140px;
+    margin-top: 130px;
+    justify-content: space-between;
+    display: flex;
+}
+.div1
+{
+    width: 17%;
+    height: 100%;
+}
+.per
+{
+    margin-top: 20px;
+    color: #93A2AB;
+    font-size: 20px;
+}
+.rabot1
+{
+    width: 100%;
+    height: 750px;
+    background-color: #F2F3F3;
+}
+.div2
+{
+    width: 75%;
+    height: 750px;
+    margin-left: 180px;
+}
+.hh1
+{
+    position: relative;
+    top: 100px;
+}
+.div3
+{
+    width: 100%;
+    height: 520px;
+    margin-top: 140px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.div4
+{
+    width: 32%;
+    height: 46%;
+    background-color: white;
+    
+}
+.hh2
+{
+    margin-left: 30px;
+}
+.top
+{
+    margin-top: 30px;
+    color: #4154D9;
+}
+.top1
+{
+    font-size: 17px;
+    margin-top: 20px;
+}
+.div5
+{
+    width: 32%;
+    height: 30%;
+    background-color: white;
+}
+.hh3
+{
+    margin-top: 100px;
+    margin-left: 100px;
+}
+.usingimage
+{
+    width: 87%;
+    height: 334px;
+    margin:auto;
+    margin-top: 20px;
+    justify-content: space-between;
+    display: flex;
+}
+.using
+{
+    width: 36px;
+    height: 36px;
+    position: relative;
+    top: 150px;
+    display: block;
+    background-image: url(./Arrow\,\ Right.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.using1
+{
+    width: 23%;
+    height: 100%;
+    background-image: url(./Rectangle\ 45.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.using2
+{
+    width: 23%;
+    height: 100%;
+    background-image: url(./Rectangle\ 46.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.using3
+{
+    width: 23%;
+    height: 100%;
+    background-image: url(./e3c9523c17e5da157b54a98d930ca682b75b233f.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.using4
+{
+    width: 23%;
+    height: 100%;
+    background-image: url(./Rectangle\ 48.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.using5
+{
+    width: 36px;
+    height: 36px;
+    position: relative;
+    top: 150px;
+    display: block;
+    background-image: url(./Arrow\,\ Right\ \(1\).png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.kulbtn
+{
+    width: 100%;
+    height: 80px;
+    background-color: #4154D9;
+    justify-content: center;
+}
+.btn4
+{
+    width: 190px;
+    height: 72px;
+    background-color: #479DCB;
+    color: white;
+}
+.divheroend
+{
+    width: 100%;
+    height: 980px;
+    background-color: #F2F3F3;
+}
+.und
+{
+    width: 75%;
+    height: 100%;
+    margin: auto;
+}
+.kulund
+{
+    width: 100%;
+    height: 80%;
+    margin-top: 100px;
+    flex-wrap: wrap;
+    display: flex;
+}
+.und1
+{
+    width: 50%;
+    height: 33%;
+}
+.und2
+{
+    height: 50px;
+    display: flex;
+    align-items: center;
+}
+.per2
+{
+    margin-top: 30px;
+    color: #565F65;
+    margin-left: 70px;
+}
+.lefthh1
+{
+    margin-left: 20px;
+}
+.heroendof1
+{
+    width: 100%;
+    height: 480px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #479DCB;
+}
+.infor
+{
+    width: 40%;
+    height: 60%;
+}
+.doorimage
+{
+    height: 100%;
+    width: 40%;
+    background-color: #565F65;
+    background-image: url(./Картинка.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.kulbtn1
+{
+    width: 400px;
+    height: 52px;
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+}
+.but
+{
+    width: 60%;
+    height: 100%;
+    background-color: #479DCB;
+}
+.but1
+{
+    width: 35%;
+    height: 100%;
+}
+.h1hend
+{
+    text-align: center;
+    margin-top: 90px;
+}
+.imageend
+{
+    width: 55%;
+    height: 334px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+.imageend1
+{
+    width: 32%;
+    height: 100%;
+    background-image: url(./Rectangle\ 49.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.imageend2
+{
+    width: 32%;
+    height: 100%;
+    background-image: url(./Rectangle\ 50.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.imageend3
+{
+    width: 32%;
+    height: 100%;
+    background-image: url(./Rectangle\ 51.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.end
+{
+    width: 100%;
+    height: 500px;
+    margin-top: 170px;
+    background-color: #F2F3F3;
+}
+.end1
+{
+    width: 75%;
+    height: 100%;
+    background-color: #4154D9;
+    margin: auto;
+}
+@media(max-width: 510px)
+{
+    .firstheader
+    {
+       height: 50px;
+       align-items: center;
+    }
+    .minu1
+    {
+        width: 25px;
+        height: 16px;
+    }
+    .par
+    {
+        display: none;
+    }
+    .btn
+    {
+        display: none;
+    }
+    .img
+    {
+        display: block;
+    }
+    .firstheader
+    {
+        justify-content: space-between;
+    }
+    .imghero
+    {
+        display: none;
+    }
+    .minu
+    {
+        display: none;
+    }
+    .btn1
+    {
+        width: 90%;
+    }
+    .par1
+    {
+        position: absolute;
+        right: 200px;
+    }
+    .under1
+    {
+        display: none;
+    }
+    .under
+    {
+        margin-right: 300px;
+        margin-bottom: 100px;
+        width: 100%;
+    }
+    .width
+    {
+        width: 100%;
+        height: 60px;
+    }
+    .par1
+    {
+        position: relative;
+        left: ;
+        right: 90px;
+    }
+    .herominu
+    {
+        width: 100%;
+        height: 300px;
+        flex-direction: column;
+        justify-content: space-around;
+    }
+    .under2
+    {
+        width: 100%;
+        justify-content: start;
+    }
+    .imgmap
+    {
+        width: 100%;
+        height: 200px;
+    }
+    .h2h
+    {
+        font-size: 25px;
+        margin-top: 20px;
+    }
+    .par4
+    {
+        font-size: 20px;
+        color: #93A2AB;
+        width: 83%;
+    }
+    .par5
+    {
+        font-size: 15px;
+    }
+    .par6
+    {
+        font-size: 20px;
+        color: #93A2AB;
+        width: 99%;
+    }
+    .information
+    {
+        height: 600px;
+    }
+    .imagedoor
+    {
+        display: none;
+    }
+    .par3
+    {
+     position: relative;
+     right: 250px;
+     width: 100%;
+    }
+    .herominu1
+    {
+        flex-direction: column;
+        justify-content: space-between;
+        height: 2000px;
+        width: 100%;
+        background-color: #479DCB;
+        justify-content: space-between;
+    }
+    .under3
+    {
+        width: 100%;
+        height: 18%;
+    }
+    .under4
+    {
+        width: 100%;
+        height: 18%;
+    }
+    .under5
+    {
+        width: 100%;
+        height: 18%;
+    }
+    .under6
+    {
+        width: 100%;
+        height: 18%;
+    }
+      .under7
+    {
+        width: 100%;
+        height: 18%;
+    }
+    .h3h
+    {
+     position: relative;
+     right: 120px;
+     font-size: 30px;
+    }
+    .herominu2
+    {
+        width: 100%;
+        height: 2800px;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+    .image1
+    {
+        width: 100%;
+        height: 13%;
+        background-size: cover;
+    }
+    .image2
+    {
+     width: 100%;
+        height: 13%;
+        background-size: cover;
+    }
+    .image3
+    {
+        width: 100%;
+        height: 13%;
+        background-size: cover;
+    }
+    .image4
+    {
+        width: 100%;
+        height: 13%;
+        background-size: cover;
+    }
+    .image5
+    {
+        width: 100%;
+        height: 13%;
+        background-size: cover;
+    }
+    .image6
+    {
+        width: 100%;
+        height: 13%;
+        background-size: cover;
+    }
+    .image7
+    {
+        width: 100%;
+        height: 13%;
+        background-size: cover;
+    }
+    .image8
+    {
+        display: none;
+    }
+    .h4h
+    {
+        font-size: 35px;
+        position: relative;
+        right: 120px;
+    }
+    .herominu3
+    {
+        width: 100%;
+        height: 2000px;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+    .imgminu1
+    {
+        width: 100%;
+        height: 18%;
+    }
+    .imgminu
+    {
+        width: 100%;
+        height: 18%;
+    }
+    .imgminu2
+    {
+        display: none;
+    }
+    .imgminu3
+    {
+        width: 100%;
+        height: 18%;
+    }
+    .imgminu4
+    {
+        width: 100%;
+        height: 18%;
+        display: block;
+    }
+    .rabot
+    {
+        width: 100%;
+        height: 2500px;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+    .h5h
+    {
+       position: relative;
+       right: 150px;
+    }
+    .divminu
+    {
+        width: 97%;
+        height: 85%;
+        flex-direction: column;
+        position: relative;
+        right: 140px;
+    }
+    .div1
+    {
+        width: 100%;
+        height: 25%;
+    }
+    .div2
+    {
+        position: relative;
+        right: 200px;
+        width: 100%;
+        height: 90%;
+        flex-direction: column;
+    }
+    .div3
+    {
+   width: 100%;
+   height: 99%;
+   flex-direction: column;
+    }
+    .div4
+    {
+        width: 95%;
+        height: 250px;
+    }
+    .div5
+    {
+        width: 95%;
+        height: 250px;
+    }
+    .rabot1
+    {
+        height: 2000px;
+        flex-direction: column;
+    }
+    .hh1
+    {
+        margin-left: 20px;
+    }
+    .tt
+    {
+        display: none;
+    }
+    .using
+    {
+        display: none;
+    }
+    .using5
+    {
+        display: none;
+    }
+    .btn4
+    {
+        
+    }
+    .divheroend
+    {
+        height: 2000px;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+    .und
+    {
+        width: 100%;
+        height: 100%;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+    .und1
+    {
+        width: 100%;
+        height: 17%;
+    }
+    .heroendof1
+    {
+        width: 100%;
+        height: 470px;
+        flex-direction: column;
+    }
+    .doorimage
+    {
+        display: none;
+    }
+    .infor
+    {
+        width: 100%;
+        height: 100%;
+        display: none;
+    }
+    .hh4
+    {
+        margin-top: 30px;
+        font-size: 40px;
+    }
+    .per3
+    {
+        font-size: 25px;
+        margin-top: 20px;
+    }
+    .kulbtn1
+    {
+        flex-direction: column;
+        width: 100%;
+        height: 150px;
+        display: none;
+    }
+    .but1
+    {
+        margin-right: 10px;
+        width: 50%;
+        margin-left: 20px;
+    }
+    .but
+    {
+        width: 90%;
+        margin: auto;
+    }
+    .bb
+{
+    background: #479dcb67 url(./Бесплатный\ выезд\ специалиста\ на\ замер.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: block;
+}
+.imageend
+{
+    width: 100%;
+    justify-content: space-around;
+}
+.imageend3
+{
+    display: none;
+}
+}
